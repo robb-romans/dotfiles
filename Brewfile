@@ -23,6 +23,8 @@ brew "curl"
 brew "dict"
 # File comparison utilities
 brew "diffutils"
+# Infamous electronic fortune-cookie generator
+brew "fortune"
 # GitHub command-line tool
 brew "gh"
 # Distributed revision control system
